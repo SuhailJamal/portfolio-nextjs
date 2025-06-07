@@ -19,7 +19,7 @@ const SkillsFooter: React.FC<MyComponentProps> = ({ items }) => {
               <img
                 src={item.icon}
                 alt={item.name}
-                className="md:w-12 md:h-12  w-5 h-5 object-contain"
+                className="md:w-12 md:h-12 w-5 h-5 object-contain"
               />
 
               <span className="md:text-sm text-xs text-center font-medium text-muted-foreground">
