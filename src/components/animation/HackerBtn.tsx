@@ -33,7 +33,7 @@ const HackerBtn = ({ label }: { label: string }) => {
   }, [label]);
 
   return (
-    <a href="/Suhail_JamalCV.pdf" download={"Suhail_JamalCV.pdf"}>
+    <a href="/Suhail_JamalCV.pdf" download={"Suhail_Jamal_Resume.pdf"}>
       <Button
         size={"lg"}
         className="text-base px-5 py-6"

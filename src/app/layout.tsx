@@ -1,19 +1,9 @@
+/* eslint-disable @next/next/no-page-custom-font */
 import type { Metadata } from "next";
-import {  Poppins, Rubik } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
 import { siteConfig } from "./page";
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-poppins",
-});
-const rubik = Rubik({
-  subsets: ["latin"],
-  weight: "600",
-  variable: "--font-rubik",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://suhailjamal-portfolio.vercel.app/"),
@@ -22,9 +12,24 @@ export const metadata: Metadata = {
     template: `%s - Software Engineer`,
   },
   description: siteConfig.description,
+  keywords: [
+    "Suhail Jamal",
+    "Software Developer",
+    "AI Engineer",
+    "RAG",
+    "LangChain",
+    "LangGraph",
+    "FastAPI",
+    "Next.js",
+    "TCS Research",
+    "Full-Stack Developer",
+  ],
+  openGraph: {
+    title: siteConfig.name,
+    description: siteConfig.description,
+    type: "website",
+  },
 
-  // added new keywords for seo
-  
   authors: [
     {
       name: "Suhail Jamal",
@@ -32,7 +37,6 @@ export const metadata: Metadata = {
     },
   ],
   creator: "Suhail Jamal",
-
 
   icons: {
     icon: "/favicon.ico",
@@ -46,7 +50,19 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${poppins.variable} ${rubik.variable}`}>
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Rubik:wght@600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>
         <main
           className={cn(
             "flex relative break-words h-dvh min-h-screen items-center justify-between pt-14 pb-4 px-40 max-md:p-4 bg-white max-sm:pt-20"
