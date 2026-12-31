@@ -5,6 +5,9 @@
 
 @layer base {
   :root {
+    --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    --font-rubik: "Rubik", ui-sans-serif, system-ui, sans-serif;
+
     --background: 0 0% 100%;
     --foreground: 222.2 84% 4.9%;
 
@@ -95,11 +98,11 @@
     background-color: hsl(var(--primary-sky));
     margin-bottom: 2rem;
 }
-.education_point::before{
+.timeline_point::before{
   content: "";
     display: block;
     position: absolute;
-    top: 46.7%;
+    top: 1.75rem;
     left: -7px;
     width: 10px;
     height: 10px;

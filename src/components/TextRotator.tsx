@@ -7,12 +7,12 @@ function TextRotator() {
         I am a
         <span className="inline-flex ml-2 flex-col h-[calc(theme(fontSize.lg)*theme(lineHeight.tight))] sm:h-[calc(theme(fontSize.3xl)*theme(lineHeight.tight))] overflow-hidden">
           <ul className="block text-left font-rubik text-lg sm:text-3xl leading-tight [&_li]:block animate-text-slide">
-            <li className="text-[#2f7df4]">Data Science Enthusiast</li>
-            <li className="text-[#2f7df4]">Software Developer Student</li>
-            <li className="text-[#2f7df4]">Machine Learning Practitioner</li>
-            <li className="text-[#2f7df4]">Nerd</li>
-            <li className="text-[#2f7df4]">Bibliophile</li>
-            <li className="text-[#2f7df4]">Gamer</li>
+            <li className="text-[#2f7df4]">Software Developer at TCS Research</li>
+            <li className="text-[#2f7df4]">AI Backend Engineer</li>
+            <li className="text-[#2f7df4]">RAG &amp; Multi-Agent Builder</li>
+            <li className="text-[#2f7df4]">Next.js &amp; FastAPI Developer</li>
+            <li className="text-[#2f7df4]">MCA Student</li>
+            <li className="text-[#2f7df4]">Full-Stack Problem Solver</li>
           </ul>
         </span>
       </div>

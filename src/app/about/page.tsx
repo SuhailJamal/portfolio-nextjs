@@ -19,11 +19,18 @@ const page = () => {
         About me
       </Badge>
       <div className="flex flex-col gap-5">
-        <Heading>Software Engineer And Data Science Student</Heading>
+        <Heading>Software Developer &amp; AI Systems Engineer</Heading>
 
         <FramerWrapper y={0} x={100}>
           <p className=" font-poppins text-xl w-full text-primary max-sm:text-xs ">
-          A Full Stack Web Developer from India, I craft web projects using modern JavaScript frameworks and responsive design, while leveraging my Data Science expertise (Python, Tableau, R) for data-driven insights. I also integrate IoT solutions, aiming to build seamless, functional, and elegant web experiences with AI and connected systems.
+          I&apos;m a Software Developer at TCS Research, designing and deploying
+          AI-augmented backend systems with FastAPI, Next.js, Docker, and Nginx.
+          My work focuses on Retrieval-Augmented Generation (RAG) pipelines and
+          multi-agent orchestration using LangChain, LangGraph, and CrewAI for
+          enterprise use cases. I&apos;m currently pursuing my Master of Computer
+          Applications (MCA) at the University of Jaipur, building on a
+          full-stack and data foundation to create intelligent, production-ready
+          applications.
           </p>
         </FramerWrapper>
       </div>

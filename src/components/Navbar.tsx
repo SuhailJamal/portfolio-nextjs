@@ -7,8 +7,6 @@ import {
   GraduationCap,
   HomeIcon,
   LightbulbIcon,
-  Mail,
-  MoreHorizontal,
   User,
 } from "lucide-react";
 
@@ -44,6 +42,11 @@ const Navbar = () => {
       title: "Education",
       icon: <GraduationCap className="h-full w-full " />,
       href: "/education",
+    },
+    {
+      title: "Experience",
+      icon: <Briefcase className="h-full w-full " />,
+      href: "/experience",
     },
     {
       title: "Projects",
