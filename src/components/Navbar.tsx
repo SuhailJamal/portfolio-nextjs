@@ -2,13 +2,10 @@
 import { cn } from "@/lib/utils";
 
 import {
-  Briefcase,
   FolderGit2,
   GraduationCap,
   HomeIcon,
   LightbulbIcon,
-  Mail,
-  MoreHorizontal,
   User,
 } from "lucide-react";
 

@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
-import { Facebook, Linkedin, Twitter, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { Linkedin } from "@/components/ui/brand-icons";
 import { buttonVariants } from "./ui/button";
 import Link from "next/link";
 import FramerWrapper from "./animation/FramerWrapper";

@@ -1,11 +1,19 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Download } from "lucide-react";
 import { Button } from "../ui/button";
 
 const HackerBtn = ({ label }: { label: string }) => {
   const [displayText, setDisplayText] = useState(label);
+  const [prevLabel, setPrevLabel] = useState(label);
   const charset = "abcdefghijklmnopqrstuvwxyz";
+
+  // Reset the text when the label changes. Adjusting state during render (rather
+  // than syncing it from an effect) is the React-recommended pattern.
+  if (prevLabel !== label) {
+    setPrevLabel(label);
+    setDisplayText(label);
+  }
 
   const randomChars = (length: number) => {
     return Array.from(
@@ -27,10 +35,6 @@ const HackerBtn = ({ label }: { label: string }) => {
     scramble(label);
     setTimeout(() => console.log("Submitted"), label.length * 50);
   };
-
-  useEffect(() => {
-    setDisplayText(label);
-  }, [label]);
 
   return (
     <a href="/Suhail_JamalCV.pdf" download={"Suhail_JamalCV.pdf"}>
