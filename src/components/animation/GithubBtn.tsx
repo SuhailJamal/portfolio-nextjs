@@ -1,4 +1,4 @@
-import { Github } from "lucide-react";
+import { Github } from "@/components/ui/brand-icons";
 import Link from "next/link";
 
 const GithubBtn = () => {
